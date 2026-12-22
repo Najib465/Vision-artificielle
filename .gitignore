@@ -1,0 +1,32 @@
+﻿# --- Données lourdes (à télécharger séparément) ---
+icdar/
+frozen_east_text_detection.pb
+*.part
+tessdata/
+
+# --- Sorties générées ---
+sortie/
+crops/
+rapport_figures/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+
+# --- OS / éditeurs ---
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# --- LaTeX ---
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
